@@ -1,0 +1,13 @@
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\Entities\obj\Debug\net10.0\Entities.csproj.AssemblyReference.cache
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\Entities\obj\Debug\net10.0\Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\Entities\obj\Debug\net10.0\Entities.AssemblyInfoInputs.cache
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\Entities\obj\Debug\net10.0\Entities.AssemblyInfo.cs
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\Entities\obj\Debug\net10.0\Entities.csproj.CoreCompileInputs.cache
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\Entities\obj\Debug\net10.0\Entities.sourcelink.json
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\Entities\bin\Debug\net10.0\Entities.deps.json
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\Entities\bin\Debug\net10.0\Entities.dll
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\Entities\bin\Debug\net10.0\Entities.pdb
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\Entities\obj\Debug\net10.0\Entities.dll
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\Entities\obj\Debug\net10.0\refint\Entities.dll
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\Entities\obj\Debug\net10.0\Entities.pdb
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\Entities\obj\Debug\net10.0\ref\Entities.dll

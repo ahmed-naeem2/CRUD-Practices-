@@ -1,0 +1,9 @@
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\CRUDExample\wwwroot\jquery.validate.min.js
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\CRUDExample\wwwroot\jquery.validate.unobtrusive.min.js
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\CRUDExample\wwwroot\StyleSheet.css
+C:\Users\Pc\source\repos\EntitityFramwork1\AspNetCore-Harsha\17. EntityFrameworkCore\01. DbContext and DbSet\CRUDExample\wwwroot\jquery.min.js
+wwwroot\StyleSheet.css
+wwwroot\jquery.min.js
+wwwroot\jquery.validate.min.js
+wwwroot\jquery.validate.unobtrusive.min.js
+wwwroot\logo.png
